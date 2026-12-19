@@ -15,6 +15,8 @@
 | 评测环境保真度 | `knowledge/cases/02-multi-agent-and-durability.md`（§4.14） | 孪生环境能复现多少难度、复现不了什么 |
 | 防自我欺骗 | `knowledge/practices/03-verification-and-safety.md`（§5） | 评测集冻结、对冲指标、目标人复核 |
 | 自助评测 harness | `knowledge/standards/06-evals-and-quality.md`（§7.7） | 用强 Agent 搭评测 harness |
+| 评测集维护与换代复核 | `knowledge/standards/06-evals-and-quality.md`（§7.1） | 退役饱和题、重扫 effort 档、量延迟/成本/一致性/误报 |
+| 被优化 Agent 的作弊与隔离 | `knowledge/standards/06-evals-and-quality.md`（§7.10 自进化纪律） | 训练/验证集分离、验证集只看分数、擂主挑战者 |
 | 反例与回归来源 | `knowledge/cases/03-evals-and-quality.md`（§5、§6） | 生产质量案例 |
 
 触发加载：只在已有需要保持稳定行为、要建或跑评测时加载。
